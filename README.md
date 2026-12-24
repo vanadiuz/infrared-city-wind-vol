@@ -65,3 +65,7 @@ By Vania Novikau, December 2026. The code was written by Claude agents.
 - Wind, wall temperatures and building download: preview tools by [Infrared City](https://infrared.city). This is not an Infrared City publication.
 - Buildings: [Overture Maps Foundation](https://overturemaps.org), © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, ODbL. The geometry was cleaned and cut.
 - [three.js](https://threejs.org), MIT license, in `app/static/vendor`.
+
+## License
+
+The code is under the [MIT license](LICENSE). It does not cover the building data (ODbL, see Credits), the output of the Infrared City tools in `results/`, or three.js, which has its own MIT license.
