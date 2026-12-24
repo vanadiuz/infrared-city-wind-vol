@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Where does the heat go?</title>
+<link rel="stylesheet" href="style.css"><link rel="icon" href="data:,">
+</head>
+<body>
+<header>
+  <h1>Where does the heat go?</h1><p id="sub">Wind and air temperature in the volume around buildings</p>
+  <button id="start" type="button">Start the 3-minute tour</button>
+</header>
+<main id="stage">
+  <canvas id="gl" aria-label="3D view of buildings, wind and air temperature"></canvas>
+  <div class="over" id="pane0"><h2></h2><div class="tags"></div><p class="card" role="alert" hidden></p></div>
+  <div class="over" id="pane1" hidden><h2></h2><div class="tags"></div><p class="card" role="alert" hidden></p></div>
+  <div id="divider" hidden></div>
+  <figure id="compass"><svg viewBox="-50 -50 100 100" role="img" aria-label="Compass with north and wind direction">
+    <circle r="36"/><g id="rose"><path class="n" d="M0-36 5-27-5-27Z"/><g id="north"><text y="-39">N</text></g>
+    <g id="arrow"><path class="shaft" d="M0-22V12"/><path class="tip" d="M0 22-7 9H7Z"/></g></g></svg><figcaption></figcaption></figure>
+  <div id="edgeon" hidden>The cut is seen from its edge. <button type="button">Turn to face it</button></div>
+  <figure id="legend"><figcaption></figcaption><div id="ramp"></div><div id="ticks"></div><div id="solidkey"><i></i><span>building cell of the solver</span></div><small id="scalenote"></small></figure>
+  <section id="demo" aria-live="polite" hidden><div id="d-track"><div id="d-bar"></div></div><div class="row"><h2 id="d-title"></h2><span id="d-step"></span></div><p id="d-text"></p><p id="d-left" hidden></p>
+    <div class="row"><button type="button" id="d-prev">Back</button><button type="button" id="d-pause">Pause</button><button type="button" id="d-next">Next</button><button type="button" id="d-stop" class="quiet">End tour</button></div></section>
+</main>
+<aside>
+  <p id="message" role="status">Loading</p>
+  <div class="two"><fieldset id="cases"><legend>Design</legend><select id="case" aria-label="Design"></select></fieldset>
+  <fieldset id="compare"><legend>Compare with</legend><select id="b" aria-label="Second design"></select></fieldset></div>
+  <fieldset id="dirs"><legend>Wind from</legend><div class="seg"></div></fieldset>
+  <fieldset id="fields"><legend>Show</legend><div class="seg"></div></fieldset>
+  <fieldset id="modes"><legend>View</legend><div class="seg"></div>
+    <label id="cutlabel" for="cut"></label><input id="cut" type="range" min="0" step="1"></fieldset>
+  <fieldset id="extra"><legend>Camera</legend><div id="views"><button type="button" data-view="iso">Overview</button><button type="button" data-view="top">Top</button><button type="button" data-view="south">From south</button><button type="button" data-view="west">From west</button></div>
+    <label class="check"><input type="checkbox" id="lines">Streamlines <span id="linesnote"></span></label></fieldset>
+  <section id="profile" hidden><h2>Air in front of the facades <span id="floortag"></span></h2><div id="chart"></div><p id="floornote"></p><details><summary>Show as table</summary><table id="table"></table></details></section>
+  <section id="facts"><h2>About these numbers</h2><dl></dl>
+    <details><summary>Real, model or mocked?</summary><p><b>Real</b>: measured data or direct output of the 3D wind solver. Screening grade, not validated. We treat the wind as a snapshot of one moment.</p><p><b>Model</b>: output of an Infrared model.</p><p><b>Mocked</b>: our assumption, or a result that uses one.</p></details></section>
+</aside>
+<div id="tip" hidden></div><div id="tip2" hidden></div><div id="tipc" hidden></div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

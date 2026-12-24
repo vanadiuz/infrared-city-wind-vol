@@ -1,0 +1,62 @@
+{
+ "library": true,
+ "classes": [
+  "270"
+ ],
+ "class_step_deg": 360,
+ "class_centres_deg": [
+  270
+ ],
+ "blend_rule": "two nearest classes by circular distance, weight linear in the angle",
+ "bounds": [
+  16.373798020488618,
+  48.20819870664841,
+  16.37725274132264,
+  48.21050096995956
+ ],
+ "bounds_note": "[w,s,e,n] WGS84 of the square tile (PNG extent); circle mask inside it",
+ "mask": {
+  "shape": "circle",
+  "centre_lonlat": [
+   16.37552538090563,
+   48.209349838303986
+  ],
+  "radius_m": 128.0,
+  "soft_edge_m": 8
+ },
+ "z_ref_m": 10,
+ "units": "ratio",
+ "png": "16-bit greyscale, north-up, value 0 invalid, ratio=(v-1)*1e-4; dir_*.v.png deg_from=(v-1)*360/65000",
+ "hours": [
+  {
+   "local": "00:00",
+   "bearing": 270,
+   "u_ref_ms": 5.0
+  }
+ ],
+ "bearings": {
+  "270": {
+   "ratio_png": "ratio_270.v.png",
+   "dir_png": "dir_270.v.png",
+   "hour_png": "ratio_270.png",
+   "height_m": 1.75,
+   "grids": [
+    "sdk/g_1p75_speed_270.json",
+    "sdk/g_1p75_direction_270.json",
+    "sdk/s_10_speed_270.json",
+    "sdk/s_30_speed_270.json"
+   ],
+   "field3d": {
+    "file": "field3d_270.bin.gz"
+   },
+   "field3d_lo": {
+    "file": "field3d_270.lo.bin.gz"
+   },
+   "lines": {
+    "file": "lines_270.json"
+   }
+  }
+ },
+ "label": "screening",
+ "wording": "3D LBM wind, screening grade, buildings and trees as solids, flat ground"
+}

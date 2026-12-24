@@ -1,0 +1,64 @@
+{
+ "site": "sim-demo",
+ "version": 1,
+ "generated_utc": "2026-12-24T20:44:26Z",
+ "label": "screening",
+ "default_set": "wind",
+ "sets": {
+  "wind": {
+   "path": "",
+   "wind": "wind/wind.json",
+   "label": "screening"
+  }
+ },
+ "files": {
+  "sdk/g_1p75_direction_270.json": {
+   "bytes": 430663,
+   "sha256": "304a3d040b7eec2d9ecd585fbdca07ddd43436dffc58b622c9ea6a991dfba772"
+  },
+  "sdk/g_1p75_speed_270.json": {
+   "bytes": 383696,
+   "sha256": "f7d452069efa191778cdef4d62d0ab35525f1ed5d015710843faf9a436079591"
+  },
+  "sdk/s_10_speed_270.json": {
+   "bytes": 383980,
+   "sha256": "70c5711280537caabaa4b0cab0ab98e53b00fea408be8d3044b523d6c768f407"
+  },
+  "sdk/s_30_speed_270.json": {
+   "bytes": 385649,
+   "sha256": "fb466e825240e3956f73e85a9d53566e839f0509b0383ebcd32fcb0352667cbc"
+  },
+  "sdk/wind_speed_270.json": {
+   "bytes": 383696,
+   "sha256": "f7d452069efa191778cdef4d62d0ab35525f1ed5d015710843faf9a436079591"
+  },
+  "wind/dir_270.v.png": {
+   "bytes": 43775,
+   "sha256": "0fc2935e2e903f13d280a47b0ba57b470e2b7fc578e93e610f7106d1338476ec"
+  },
+  "wind/field3d_270.bin.gz": {
+   "bytes": 360231,
+   "sha256": "01fee0fe88fdd0412ecf7328f672a28cb6fb52814a3c033f12cd1593b1014eb9"
+  },
+  "wind/field3d_270.lo.bin.gz": {
+   "bytes": 13941,
+   "sha256": "e2311855e946b2688ddeb4ae03047ccf01992c730a4f925072bdf6686004796a"
+  },
+  "wind/lines_270.json": {
+   "bytes": 1167259,
+   "sha256": "89983ef40ada9e4b8c11ec0c36d56d77bfab1299563226639bf78a60d72d3ba9"
+  },
+  "wind/ratio_270.png": {
+   "bytes": 47585,
+   "sha256": "141157f7460513683d034bb760e043e7723fe2480ea8ef76d7a45e0d53e79b7b"
+  },
+  "wind/ratio_270.v.png": {
+   "bytes": 56450,
+   "sha256": "49dba08cdadbe43c39a1d8efe9dbab3352837f16669ccaa9367d68512e3f7183"
+  },
+  "wind/wind.json": {
+   "bytes": 1336,
+   "sha256": "d0b3bc0d86b86a15db3626fe391b996b0f951bf1e57ec9d66a49d14bcd6a5c57"
+  }
+ }
+}

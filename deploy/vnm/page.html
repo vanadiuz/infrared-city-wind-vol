@@ -1,0 +1,37 @@
+<!-- wp:html -->
+<style>
+.irc{max-width:1200px;margin:0 auto;padding:0 20px;box-sizing:border-box;font-size:17px;line-height:1.6}
+.irc *{box-sizing:border-box}.irc p{margin:0 0 1em}.irc h2{font-size:26px;line-height:1.25;margin:1.8em 0 .6em}
+.irc .lead{font-size:21px;line-height:1.5;max-width:46em}.irc .txt{max-width:46em}
+.irc iframe{display:block;width:100%;height:min(820px,88vh);min-height:600px;border:1px solid #8885;border-radius:10px;background:#f4f3ef}
+.irc .bar{display:flex;flex-wrap:wrap;gap:10px 22px;margin:12px 0 0;font-size:15px}
+.irc .scroll{overflow-x:auto}.irc table{width:100%;border-collapse:collapse;font-size:16px;min-width:560px}
+.irc th,.irc td{text-align:left;vertical-align:top;padding:10px 14px 10px 0;border:0;border-bottom:1px solid #8886}
+.irc .note{font-size:15px;opacity:.85}
+@media(max-width:900px){.irc iframe{height:86vh}}
+</style>
+<div class="irc">
+<p class="lead">How does warm air move up through a street block, and does changing the block let it out? This is a 3D view of the air around Volkertplatz in Vienna, floor by floor, on a hot June afternoon.</p>
+<iframe src="/wp-content/uploads/infrared-city/viewer/index.html" title="Interactive 3D view of buildings, wind and air temperature around Volkertplatz, Vienna" loading="lazy" allowfullscreen></iframe>
+<p class="bar"><a href="/wp-content/uploads/infrared-city/viewer/index.html" target="_blank" rel="noopener">Open the 3D view full screen</a><a href="/wp-content/uploads/infrared-city/viewer/index.html?case=base&amp;b=tower&amp;dir=140" target="_blank" rel="noopener">Compare today’s block with the tower</a></p>
+
+<h2>What it shows</h2>
+<p class="txt">Heat maps of cities usually show the ground. People live on the floors above. Here a 3D wind field carries the heat of walls, roofs and ground through the whole air volume, in 5 m cells. The result is T′: how much warmer the air is than the wind that arrives at the block.</p>
+<p class="txt">The hour is 26 June, 15:00, in a typical year: 33.7 °C, wind 5 m/s from the south-east.</p>
+
+<h2>What came out</h2>
+<p class="txt"><strong>For this hour, none of the three design changes can be shown to let the heat out of the courtyard.</strong> The air at the courtyard facades is 0.78 K warmer than the incoming wind, against 0.60 K on the street side.</p>
+<div class="scroll"><table>
+<thead><tr><th>Design</th><th>Change in air temperature</th><th>How sure</th></tr></thead>
+<tbody>
+<tr><td>One house removed</td><td>+0.14 K at the courtyard facades</td><td>Not resolved: two runs of the same city differ by up to 0.15 K</td></tr>
+<tr><td>One house raised to 60 m</td><td>−0.33 K on the square</td><td>An indication, from one pair of runs</td></tr>
+<tr><td>Greener ground</td><td>−0.09 K on the square</td><td>Resolved only for this one wind field and an assumed cut in ground heat</td></tr>
+</tbody></table></div>
+
+<h2>Real, model or assumed</h2>
+<p class="txt"><strong>Real:</strong> building data, weather data and the direct output of the 3D wind solver. The wind is screening grade, not validated, and is treated as a snapshot of one moment.<br><strong>Model:</strong> wall temperatures.<br><strong>Assumed (“mocked” in the viewer):</strong> the three designs, the heat from ground and roofs, how strongly walls heat the air, and the mixing of the air. Every T′ value depends on these, so T′ is marked as mocked.</p>
+<p class="txt">Warm air does not push the wind in this model. In calm courtyards it would, so the designs are not ranked there. Do not use these numbers for a real project.</p>
+<p class="note txt">By Dr. Ivan (Vania) Novikau, December 2026. The question and the reading of the wind are mine; Claude agents proposed the site and designs, wrote the code and ran the models. Wind, wall temperatures and building data come from preview tools by Infrared City. This page is not an Infrared City publication.</p>
+</div>
+<!-- /wp:html -->

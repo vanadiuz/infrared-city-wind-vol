@@ -1,0 +1,94 @@
+{
+ "main_hour": "hot-windy",
+ "t_air_C": 33.7,
+ "wind_speed_10m": 5.0,
+ "directions": [
+  140,
+  320,
+  230,
+  50
+ ],
+ "hours": {
+  "hot-windy": {
+   "id": "hot-windy",
+   "date": [
+    6,
+    26
+   ],
+   "hour": 15,
+   "clock": "local standard time (UTC+1), summer clock is +1 h",
+   "t_air": 33.7,
+   "rh": 37.0,
+   "wind": 5.0,
+   "wind_dir": 140.0,
+   "ghi": 606.0,
+   "dni": 632.0,
+   "dhi": 149.0,
+   "ir_sky": 401.0,
+   "rain": 0.1,
+   "run_direction": 140,
+   "direction_error_deg": 0.0,
+   "sun_elevation": 46.27002758963296,
+   "sun_azimuth": 252.0700002065068,
+   "richardson_estimate": {
+    "low": 0.16,
+    "high": 0.29,
+    "t_excess_K": 1.0,
+    "height_m": 20.0,
+    "canopy_speed_ratio": [
+     0.3,
+     0.4
+    ],
+    "provenance": "mocked",
+    "note": "estimate before the runs"
+   },
+   "role": "main",
+   "reason": "Hottest daily mean of the typical year. At 15 h it is 33.7 degC with 5 m/s and a high sun: hot and windy enough for passive heat to be defensible, not certain."
+  },
+  "hot-calm": {
+   "id": "hot-calm",
+   "date": [
+    8,
+    2
+   ],
+   "hour": 14,
+   "clock": "local standard time (UTC+1), summer clock is +1 h",
+   "t_air": 32.3,
+   "rh": 41.0,
+   "wind": 2.0,
+   "wind_dir": 130.0,
+   "ghi": 645.0,
+   "dni": 642.0,
+   "dhi": 147.0,
+   "ir_sky": 384.0,
+   "rain": 0.0,
+   "run_direction": 140,
+   "direction_error_deg": 10.0,
+   "sun_elevation": 51.25870199398683,
+   "sun_azimuth": 229.0139629004221,
+   "richardson_estimate": {
+    "low": 2.55,
+    "high": 4.54,
+    "t_excess_K": 2.5,
+    "height_m": 20.0,
+    "canopy_speed_ratio": [
+     0.3,
+     0.4
+    ],
+    "provenance": "mocked",
+    "note": "estimate before the runs"
+   },
+   "role": "counter-example",
+   "reason": "Hot day (32.3 degC) with the weakest wind around noon, 2 m/s. Heat matters most here, but buoyancy drives the air, so the passive assumption fails."
+  }
+ },
+ "direction_coverage": {
+  "hours": 272,
+  "mean_error_deg": 15.569852941176471,
+  "share_within_22p5": 0.7610294117647058
+ },
+ "direction_reason": "140 is the wind of the main hour; 320 the second peak of the hot-hour rose; 230 and 50 are across them. Hot hours: day reaches 30 degC, 9 to 20 h, wind above zero.",
+ "source": "AUT_WI_Wien-Innere.Stadt.110340_TMYx.2009-2023 via client.weather, uuid d7ea920c-46cc-4f17-ba93-1c59196e65a4",
+ "provenance": "real",
+ "note": "Typical-year file: measured months from different years joined together, not a forecast or one real summer. Station wind is used as the 10 m wind; its mast height is not in the data."
+}

@@ -1,0 +1,19 @@
+.env
+.env.*
+!.env.example
+.venv
+__pycache__/
+.pytest_cache/
+.DS_Store
+node_modules/
+out/
+runs/*
+!runs/twobox.request.json
+# raw solver and SDK downloads stay out; the viewer data and the two-box fixture are in
+results/*
+!results/web/
+!results/twobox/
+results/web/.app*
+results/web/*.log
+results/web/*.pid
+deploy/vnm/viewer/

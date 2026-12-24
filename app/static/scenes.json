@@ -1,0 +1,20 @@
+[
+ {"title": "Where does the heat go?", "seconds": 20, "case": "main", "view": "iso", "orbit": 20, "state": {"q": "speed", "mode": "z", "cut": 0, "lines": true},
+  "text": "Most maps show wind near the ground. People live on every floor above it. Here the wind is known in the whole volume, in cells of 5 metres. The lines show where the air travels."},
+ {"title": "One level is not enough", "seconds": 20, "case": "main", "view": "iso", "sweep": [0, 0.5], "state": {"q": "speed", "mode": "z", "cut": 0, "lines": false},
+  "text": "We climb through the levels. Pale areas are calm, dark blue is fast. The shelter behind the buildings changes with height, so a map of one level cannot describe the block."},
+ {"title": "Air goes up and down", "seconds": 25, "case": "main", "view": "south", "sweep": [0.3, 0.7], "state": {"q": "w", "mode": "y", "cut": 15, "lines": false},
+  "text": "A vertical cut from west to east, moving north. Red air rises, blue air sinks. This motion lifts warm air out of a street or presses it back down. A ground map cannot show it."},
+ {"title": "Now add heat", "seconds": 25, "case": "main", "heat": true, "view": "south", "state": {"q": "T", "mode": "y", "cut": 27, "lines": false},
+  "text": "Sun-warmed surfaces heat the air, and the wind carries it. Read the label: T' is mocked, because heat inputs and mixing are partly our assumptions. It means: if this moment held."},
+ {"title": "The warm air as a cloud", "seconds": 20, "case": "main", "heat": true, "view": "iso", "orbit": 30, "state": {"q": "T", "mode": "volume", "cut": 12, "lines": false},
+  "text": "The same field without a cut. Dark orange is the warmest air. Look for it in closed courtyards and behind long walls, where the wind is weak."},
+ {"title": "What each floor feels", "seconds": 25, "case": "main", "heat": true, "view": "iso", "orbit": 20, "state": {"q": "T", "mode": "floors", "cut": 0, "lines": false},
+  "text": "Every wall has the colour of the air right in front of it. This is the air that enters through an open window. The chart on the right gives the mean for each floor."},
+ {"title": "Compare: one opening in the block", "seconds": 15, "case": "base", "b": "gap", "heat": true, "view": "iso", "state": {"q": "T", "mode": "z", "cut": 0, "lines": false},
+  "text": "Same weather and colour scale on both sides. This is one pair of wind snapshots, so a difference is an indication. The report compares it with the noise."},
+ {"title": "Compare: one taller building", "seconds": 15, "case": "base", "b": "tower", "heat": true, "view": "south", "state": {"q": "w", "mode": "y", "cut": null, "lines": false},
+  "text": "Both cuts pass through the place of the new tower. Watch the red and blue air around it. The tower was solved on another grid, so compare the pattern, not single cells."},
+ {"title": "What this does not show", "seconds": 15, "case": "main", "view": "top", "state": {"q": "speed", "mode": "z", "cut": 0, "lines": true},
+  "text": "Three limits. The wind is one snapshot of screening grade, not validated. Warm air does not push the wind here, although it would in calm courtyards. A street is only a few cells wide."}
+]
